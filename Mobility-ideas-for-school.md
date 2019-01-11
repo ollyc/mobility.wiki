@@ -55,4 +55,5 @@ Ideas:
 - Drop off points + crocodiles
 - Ask TEC to run more buses at peak times
 - Change speed limit around school
+- Provide e-bikes for test (one-off "come and try an e-bike" day or a week's loan of e-bike to test)
 - Rewards for parents/kids who use mobilité douce (badge, cookies, ...)
