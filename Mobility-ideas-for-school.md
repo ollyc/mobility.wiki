@@ -55,3 +55,4 @@ Ideas:
 - Drop off points + crocodiles
 - Ask TEC to run more buses at peak times
 - Change speed limit around school
+- Rewards for parents/kids who use mobilité douce (badge, cookies, ...)
