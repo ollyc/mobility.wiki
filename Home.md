@@ -4,13 +4,11 @@ Welcome to the activism wiki!
 
 * [Behavioural Psychology In Transport](https://communities.theiet.org/groups/blogpost/view/55/223/5193)
 
-  5 Presentations from a 2017 seminar:
+  6 Presentations from a 2017 seminar:
   * Are we nearly there yet? Incorporating human psychology into transportation. (Rory Sutherland, Executive Creative Director, OgilvyOne)
   * Behaviour Change at TfL (Ian Pring, Customer Insights Manager, Transport for London (TfL))
   * The Instrumented Passenger Project (Dr Joan Harvey, Senior Lecturer, Newcastle University)
   * How people deal with travel disruption (Professor Jillian Anable, Professor of Transport and Energy, Institute for Transport Studies, University of Leeds)
   * Behaviour change in young and novice drivers (Dr Shaun Helman, Head of Transport Psychology, and Rebecca Posner, Psychologist, Transport Research Laboratory (TRL)) 
-
-
-Beat the Street: Harnessing gamification for population level changes in active travel
-Marc Harris, Research and Evaluation Lead, Intelligent Health
+  * Beat the Street: Harnessing gamification for population level changes in active travel
+(Marc Harris, Research and Evaluation Lead, Intelligent Health)
