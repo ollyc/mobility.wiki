@@ -10,6 +10,10 @@ http://www.tolkampmetaalspecials.nl/
 
 https://www.gracq.org/clapauvelo
 
+# Inspiration pour notre projet et la mobilité à Liège
+
+- A Séville: https://usa.streetsblog.org/2018/05/07/six-secrets-from-the-planner-of-sevillas-lightning-bike-network/
+- A Oslo: [4 mesures prises à Oslo pour se débarrasser des voitures](https://www.youtube.com/watch?v=GaP7QUO4QB0)
 
 # Interesting Links
 
