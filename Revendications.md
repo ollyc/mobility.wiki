@@ -40,6 +40,7 @@ J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage cla
 
 ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_01.JPG) ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_02.JPG)
 
+Maintenant, je sais qu'ils font un blocage à Liège sur l'idée de créer des rues cyclables même lorsque la rue est clairement trop étroite pour faire autrement (par exemple rue Saint Gilles, où on se fait talonner par les bus qui s'imaginent qu'ils vont pouvoir nous dépasser). Dans le cas de la rue du Laveu, sens unique descendant, il est peu probable d'avoir de souci avec une voiture qui voudrait dépasser, car la descente fait qu'on roule plus vite (et la rue est en zone 30 de toute façon). Mais il me semble bon de souligner le fait qu'on est dans un cas de rue cyclable et qu'il serait autant de le signaler comme il faut...
 
 ## Création d'un passage pour piétons à hauteur du n° 26 (opposé au 25).
 
@@ -54,3 +55,12 @@ Elle a oublié ce point. Phil, tu situes mieux que moi, pourrais-tu vérifier qu
 ## Possibilité de mettre la rue Chauve-Souris en sens unique
 
 Cela doit faire l'objet d'une étude plus approfondie (comprenez: comptez pas trop dessus). Dans la discussion, le sens unique descendant était entendu. Permettrait d'avoir la rue du Laveu à sens unique jusqu'à la rue Jacob Makoy, et la rue Comhaire en sens unique sur toute sa longueur. Point de vue fluidité, c'est plutôt mieux. Bien sûr, il y a toujours la convergeance des rue du Laveu et rue Chauve-Souris, mais à partir du moment où ceux de la rue Mueseler ne tentent plus de traverser pour aller rue Chauve-Souris, ça peut franchement aider...
+
+## Résumé des demandes de base
+
+Voici la liste telle qu'on pourrait la lui retourner. Je pense important de le faire cette semaine pour que cela avance. Pas essentiel d'entrer dans les détails pour tout. Il est clair que la plupart des points autres que les passages pour piétons ne seront pas traités avant longtemps. Mais important de signaler ce qui va ou pas...
+
+- demande création de passages pour piétons Laveu, Comhaire, Faille (voir schémas)
+- placement de potelets pour sécuriser ces passages partout où les voitures stationnent (pas de potelets ailleurs que pour cette fin)
+- demande de marquage cycliste au sol dans les deux sens (image avec exemple concret à l'appui). 
+- création de stationnement vélo devant l'école: à faire en concertation avec le groupe mobilité comme représentant de l'école pour éviter encombrement et conflit avec les piétons.
