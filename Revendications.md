@@ -34,9 +34,9 @@ Correspond au trottoir devant l'épicerie russe. Après réflexion, et papotes d
 
 Il s'agit du passage pour piéton traversant la rue du laveu juste au-dessus du croisement avec la rue Chauve-souris. Là, si on crée un passage pour piétons, c'est logique de sécuriser autour avec des potelets. Mais je serais tentée d'ajouter qu'il en faut des deux côtés de la rue!
 
-# Demande de dessins de vélos dans les deux sens de circulation sur la voie de roulement étant donné que c'est un SUL fort fréquenté par les parents et élèves.
+## Demande de dessins de vélos dans les deux sens de circulation sur la voie de roulement étant donné que c'est un SUL fort fréquenté par les parents et élèves.
 
-J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair en effet des vélos dans les deux sens. Voir l'exemple suivant (c'est à Bruxelles, donc les autorités belges sont capables de faire les choses bien aussi ;)!!): "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
+J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair des vélos dans les deux sens. Voir l'exemple suivant (c'est à Bruxelles, pas dans une contrée lointaine et inconnue, donc les autorités belges sont capables de faire les choses bien - ou mieux - aussi ;)!!): "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
 
 ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_01.JPG) ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_02.JPG)
 
