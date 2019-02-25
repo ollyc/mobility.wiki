@@ -61,6 +61,8 @@ Cela doit faire l'objet d'une étude plus approfondie (comprenez: comptez pas tr
 Voici la liste telle qu'on pourrait la lui retourner. Je pense important de le faire cette semaine pour que cela avance. Pas essentiel d'entrer dans les détails pour tout. Il est clair que la plupart des points autres que les passages pour piétons ne seront pas traités avant longtemps. Mais important de signaler ce qui va ou pas...
 
 - demande création de passages pour piétons Laveu, Comhaire, Faille (voir schémas)
+- signalisation attention école
+- *ne pas* officialiser le stationnement deux roues sur le trottoir
 - placement de potelets pour sécuriser ces passages partout où les voitures stationnent (pas de potelets ailleurs que pour cette fin)
 - demande de marquage cycliste au sol dans les deux sens (image avec exemple concret à l'appui). 
 - création de stationnement vélo devant l'école: à faire en concertation avec le groupe mobilité comme représentant de l'école pour éviter encombrement et conflit avec les piétons.
