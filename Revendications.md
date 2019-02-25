@@ -16,13 +16,15 @@ Je suis plutôt pour garder une certaine "tolérance" pour ce parking qui est mo
 
 ## Création d'anneaux pour vélos sur le trottoir devant l'école primaire.
 
-Trop vague :/... Il faudrait venir avec des idées et exemples concrets. Peut-être prendre des conseils auprès du Gracq? Le format anneaux n'est pas le plus efficace si on veut éviter d'être au milieu du jeu de quilles pour les piétons. Voici une suggestion (très basique, mais au moins cela fait appel à du matos qu'ils ont à la ville):
+Trop vague :/... Il faudrait venir avec des idées et exemples concrets. Peut-être prendre des conseils auprès du Gracq? Le format anneaux n'est pas le plus efficace si on veut éviter d'être au milieu du jeu de quilles pour les piétons...
 
 
 
 ## Créations des passages pour piétons dans les carrefours Laveu/Museleer, Laveu/Jacob Makoy et Laveu/Hézelon.
 
 Ici ce n'est pas très spécifique non plus. Voici un petit plan avec en vert les passages qui existent, et en rouge ceux qui ont été évoqués avec elle. Comme c'est le point qui nous importe le plus, il me semble important de s'assurer que la demande est claire et précise... 
+
+![Plan du Laveu - passages pour piétons](images/plan_laveu_v02.png)
 
 ## Placement de poteaux sur trottoir afin d'éviter les "deux roues" trottoir du n° 42 au n° 50.
 
@@ -36,11 +38,16 @@ Il s'agit du passage pour piéton traversant la rue du laveu juste au-dessus du 
 
 J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair en effet des vélos dans les deux sens. Voir l'exemple suivant (c'est à Bruxelles, donc les autorités belges sont capables de faire les choses bien aussi ;)!!): "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
 
+![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_01.JPG) ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_02.JPG)
 
 
 ## Création d'un passage pour piétons à hauteur du n° 26 (opposé au 25).
 
 Rue Comhaire (connexion escalier - rue Chauve-Souris). Oui :).
+
+## Création d'un passage pour piétons à la Faille
+
+Elle a oublié ce point. Phil, tu situes mieux que moi, pourrais-tu créer un petit schéma comme celui pour le Laveu, avec ce qu'elle t'a expliqué, histoire d'être certains qu'on s'est bien compris?
 
 ## Possibilité de mettre la rue Chauve-Souris en sens unique
 
