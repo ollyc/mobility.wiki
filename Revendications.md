@@ -16,13 +16,15 @@ Je suis plutôt pour garder une certaine "tolérance" pour ce parking qui est mo
 
 ## Création d'anneaux pour vélos sur le trottoir devant l'école primaire.
 
-Trop vague :/... Il faudrait venir avec des idées et exemples concrets. Peut-être prendre des conseils auprès du Gracq? Le format anneaux n'est pas le plus efficace si on veut éviter d'être au milieu du jeu de quilles pour les piétons. Voici une suggestion (très basique, mais au moins cela fait appel à du matos qu'ils ont à la ville):
+Trop vague :/... Il faudrait venir avec des idées et exemples concrets. Peut-être prendre des conseils auprès du Gracq? Le format anneaux n'est pas le plus efficace si on veut éviter d'être au milieu du jeu de quilles pour les piétons...
 
 
 
 ## Créations des passages pour piétons dans les carrefours Laveu/Museleer, Laveu/Jacob Makoy et Laveu/Hézelon.
 
 Ici ce n'est pas très spécifique non plus. Voici un petit plan avec en vert les passages qui existent, et en rouge ceux qui ont été évoqués avec elle. Comme c'est le point qui nous importe le plus, il me semble important de s'assurer que la demande est claire et précise... 
+
+![Plan du Laveu - passages pour piétons](images/plan_laveu_v02.png)
 
 ## Placement de poteaux sur trottoir afin d'éviter les "deux roues" trottoir du n° 42 au n° 50.
 
