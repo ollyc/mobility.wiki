@@ -38,11 +38,16 @@ Il s'agit du passage pour piéton traversant la rue du laveu juste au-dessus du 
 
 J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair en effet des vélos dans les deux sens. Voir l'exemple suivant (c'est à Bruxelles, donc les autorités belges sont capables de faire les choses bien aussi ;)!!): "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
 
+![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_01.JPG) ![Exemple marquage rue cyclable & SUL](images/exemple_SUL_rue_cyclable_02.JPG)
 
 
 ## Création d'un passage pour piétons à hauteur du n° 26 (opposé au 25).
 
 Rue Comhaire (connexion escalier - rue Chauve-Souris). Oui :).
+
+## Création d'un passage pour piétons à la Faille
+
+Elle a oublié ce point. Phil, tu situes mieux que moi, pourrais-tu créer un petit schéma comme celui pour le Laveu, avec ce qu'elle t'a expliqué, histoire d'être certains qu'on s'est bien compris?
 
 ## Possibilité de mettre la rue Chauve-Souris en sens unique
 
