@@ -34,7 +34,9 @@ Il s'agit du passage pour piéton traversant la rue du laveu juste au-dessus du 
 
 # Demande de dessins de vélos dans les deux sens de circulation sur la voie de roulement étant donné que c'est un SUL fort fréquenté par les parents et élèves.
 
-J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair en effet des vélos dans les deux sens. Voir l'exemple suivant: "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
+J'ajouterais: demande de conversion de la rue en rue cyclable. Avec marquage clair en effet des vélos dans les deux sens. Voir l'exemple suivant (c'est à Bruxelles, donc les autorités belges sont capables de faire les choses bien aussi ;)!!): "gros" marquage vélos + flèches dans la direction du sens unique, plus petit marquage en sens inverse, indication rue cyclable claire.
+
+
 
 ## Création d'un passage pour piétons à hauteur du n° 26 (opposé au 25).
 
