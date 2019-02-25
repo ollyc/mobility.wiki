@@ -47,7 +47,9 @@ Rue Comhaire (connexion escalier - rue Chauve-Souris). Oui :).
 
 ## Création d'un passage pour piétons à la Faille
 
-Elle a oublié ce point. Phil, tu situes mieux que moi, pourrais-tu créer un petit schéma comme celui pour le Laveu, avec ce qu'elle t'a expliqué, histoire d'être certains qu'on s'est bien compris?
+Elle a oublié ce point. Phil, tu situes mieux que moi, pourrais-tu vérifier que le plan ci-dessous est correct? J'ai retenu qu'il s'agissait d'un passage plus bas que la rue de la Faille, pour rejoindre l'arrêt de bus de l'autre côté de la rue des Wallons. 
+
+![Position passage pour piétons pour l'école de la Faille](images/plan_faille.png)
 
 ## Possibilité de mettre la rue Chauve-Souris en sens unique
 
