@@ -24,6 +24,8 @@ https://www.gracq.org/clapauvelo
 
 # Interesting Links
 
+* [communication avec la presse - Tick-Tock List](http://interconnected.org/home/2017/10/26/ticktock)
+
 * [Behavioural Psychology In Transport](https://communities.theiet.org/groups/blogpost/view/55/223/5193)    
  https://communities.theiet.org/groups/blogpost/view/55/223/5193
 
