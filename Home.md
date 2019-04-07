@@ -21,6 +21,9 @@ https://www.gracq.org/clapauvelo
 
 - A Séville: https://usa.streetsblog.org/2018/05/07/six-secrets-from-the-planner-of-sevillas-lightning-bike-network/
 - A Oslo: [4 mesures prises à Oslo pour se débarrasser des voitures](https://www.youtube.com/watch?v=GaP7QUO4QB0)
+- http://www.brusselstimes.com/brussels/14815/green-light-for-good-move-brussels-10-year-mobility-plan
+- http://www.brusselstimes.com/brussels/14841/brussels-moves-to-make-streets-around-its-schools-safer
+
 
 # Interesting Links
 
